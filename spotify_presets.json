@@ -1,4 +1,13 @@
 {
+    "1.3.14 (2026-12-11)": {
+        "version": "1.3.14.3023.gf33a674ba89d",
+        "loadspot_url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.14.3023.gf33a674ba89d-x64.exe",
+        "loadspot_url_x86": "",
+        "loadspot_url_arm64": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.14.3023.gf33a674ba89d-arm64.exe",
+        "archive_url": "https://archive.org/download/spotify-installer-museum/windows/x86_64/exe/spotify_installer-1.3.14.3023.gf33a674ba89d-x64.exe",
+        "archive_url_x86": "",
+        "archive_url_arm64": "https://archive.org/download/spotify-installer-museum/windows/arm64/exe/spotify_installer-1.3.14.3023.gf33a674ba89d-arm64.exe"
+    },
     "1.3.13 (2026-12-04)": {
         "version": "1.3.13.2972.g6a2b09afd11e",
         "loadspot_url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.13.2972.g6a2b09afd11e-x64.exe",
