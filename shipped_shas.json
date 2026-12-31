@@ -1,4 +1,8 @@
 {
+    "2.47.0": {
+        "cli": "4bd44494d80b94b0d1613a9bf125c40bdbb0b5f8",
+        "themes": "78a2b38413c2b4fb64b44ffeab2bc41b04dd11ce"
+    },
     "2.46.7": {
         "cli": "867df4af012a07f0b9d5c6b4bc8d7c29badb8ca9",
         "themes": "176fdc7b334c3579475edc3f17452bf87f53d51b"
